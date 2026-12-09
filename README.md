@@ -1,1 +1,1 @@
-# Open-Sources-Transmitter-Using-STM32
+# Open-Source-ELRS-Transmitter-Using-STM32
